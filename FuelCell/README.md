@@ -9,7 +9,7 @@ A instantaneous measure of hydrogen consumption / power generation by a fuel cel
 notes appearing in the beginning of the README.md at the root of the data model directory
 ### Specification
 
-Link to the [interactive specification](https://swagger.lab.fiware.org/?url=https://smart-data-models.github.io/dataModel.EnergyStorage/FuelCell/swagger.yaml)
+Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.EnergyStorage/FuelCell/swagger.yaml)
 
 Link to the [specification](https://github.com/smart-data-models/dataModel.EnergyStorage/blob/master/FuelCell/doc/spec.md)
 
